@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "zephor",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "autoPort": true,
+      "env": {
+        "DATABASE_URL": "file:./prisma/dev.db",
+        "NEXTAUTH_SECRET": "zephor-dev-secret",
+        "NEXTAUTH_URL": "http://localhost:3000"
+      }
+    }
+  ]
+}
